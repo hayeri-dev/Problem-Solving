@@ -10,4 +10,4 @@ This repository contains my solutions to algorithmic problems on various platfor
 
 | Platform | Problem | Difficulty | Solution |
 | :---: | :--- | :---: | :---: |
-| LeetCode | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [Link](./LeetCode/Easy/Two-Sum/) |
+| LeetCode | [1. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/description/) | Easy | [Link](./LeetCode/Climbing-Stairs/) |
