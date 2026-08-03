@@ -7,7 +7,7 @@ This repository contains my solutions to algorithmic problems on various platfor
 * Python
 
 ## Problems
-
+### Arrays
 | Platform | Problem | Difficulty | Solution |
 | :---: | :--- | :---: | :---: |
 | LeetCode | [1. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/description/) | Easy | [Link](./LeetCode/Climbing_Stairs.cpp/) |
