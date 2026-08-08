@@ -14,4 +14,5 @@ This repository contains my solutions to algorithmic problems on various platfor
 | LeetCode | [3. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/description/) | 🔵 | [Link](LeetCode/Array/Median_of_two_sorted_arrays.java) | Array |
 | LeetCode | [4. Container With Most Water](https://leetcode.com/problems/two-sum/description/) | 🟡 | [Link](LeetCode/Array/Container_With_Most_Water.java) | Array |
 | LeetCode | [5. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/description/) | 🟢 | [Link](LeetCode/String/Longest_Substring_Without_Repeating_Characters.java) | String |
+| LeetCode | [6. Integer to Roman](https://leetcode.com/problems/integer-to-roman/description/) | 🟢 | [Link](LeetCode/HashMap/Integer_to_Roman.java) | HashMap |
 
