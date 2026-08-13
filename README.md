@@ -15,7 +15,7 @@ This repository contains my solutions to algorithmic problems on various platfor
 | LeetCode | [4. Container With Most Water](https://leetcode.com/problems/two-sum/description/) | 🟡 | [Link](LeetCode/Array/Container_With_Most_Water.java) | Array |
 | LeetCode | [5. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/description/) | 🟢 | [Link](LeetCode/String/Longest_Substring_Without_Repeating_Characters.java) | String |
 | LeetCode | [6. Integer to Roman](https://leetcode.com/problems/integer-to-roman/description/) | 🟡 | [Link](LeetCode/HashMap/Integer_to_Roman.java) | HashMap |
-| LeetCode | [7. ]() | 🟢 | [Link](LeetCode/) |  |
+| LeetCode | [7. Roman to Integer](https://leetcode.com/problems/roman-to-integer/description/) | 🔵 | [Link](LeetCode/HashMap/Roman_to_Integer.java) | HashMap |
 | LeetCode | [8. ]() | 🟢 | [Link](LeetCode/) |  |
 | LeetCode | [9. ]() | 🟢 | [Link](LeetCode/) |  |
 | LeetCode | [10. ]() | 🟢 | [Link](LeetCode/) |  |
