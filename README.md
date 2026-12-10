@@ -22,6 +22,7 @@ This repository contains my solutions to algorithmic problems on various platfor
 ## Codeforces
 | Problem | Difficulty | Solution | Category |
 | :--- | :---: | :---: | :---: |
-| [Watermelon](https://codeforces.com/problemset/problem/4/A) | 800 | [Link](LeetCode/) | brute force, math |
+| [Watermelon](https://codeforces.com/problemset/problem/4/A) | 800 | [Link](Codeforces/Watermelon.cpp) | brute force, math |
+| [ ]() | 000 | [Link](Codeforces/) |  |
 
 
