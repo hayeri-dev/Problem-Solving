@@ -1,5 +1,5 @@
 # Problem-Solving
-This repository contains my solutions to algorithmic problems on various platforms such as LeetCode, Kattis, and Quera.
+This repository contains my solutions to algorithmic problems on various platforms such as Leetcode, and Codeforces.
 
 ## Languages Used
 * Java
