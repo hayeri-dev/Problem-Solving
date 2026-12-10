@@ -2,8 +2,8 @@
 This repository contains my solutions to algorithmic problems on various platforms such as Leetcode, and Codeforces.
 
 ## Languages Used
-* Java
 * C++
+* Java
 * Python
 
 ## LeetCode Problems
