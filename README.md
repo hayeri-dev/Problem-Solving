@@ -6,7 +6,7 @@ This repository contains my solutions to algorithmic problems on various platfor
 * Java
 * Python
 
-## LeetCode Problems
+## LeetCode
 | Problem | Difficulty | Solution | Category |
 | :--- | :---: | :---: | :---: |
 | [1. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/description/) | 🟢 | [Link](./LeetCode/Climbing_Stairs.cpp/) | ----- |
@@ -18,7 +18,10 @@ This repository contains my solutions to algorithmic problems on various platfor
 | [7. Roman to Integer](https://leetcode.com/problems/roman-to-integer/description/) | 🔵 | [Link](LeetCode/HashMap/Roman_to_Integer.java) | HashMap |
 | [8. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/description/) | 🔵 | [Link](LeetCode/Array/Longest_Common_Prefix.java) | Array |
 | [9. ]() | 🟢 | [Link](LeetCode/) |  |
-| [10. ]() | 🟢 | [Link](LeetCode/) |  |
-| [11. ]() | 🟢 | [Link](LeetCode/) |  |
-| [12. ]() | 🟢 | [Link](LeetCode/) |  |
+
+## Codeforces
+| Problem | Difficulty | Solution | Category |
+| :--- | :---: | :---: | :---: |
+| [Watermelon](https://codeforces.com/problemset/problem/4/A) | 800 | [Link](LeetCode/) | brute force, math |
+
 
