@@ -25,6 +25,8 @@ This repository contains my solutions to algorithmic problems on various platfor
 | [Watermelon](https://codeforces.com/problemset/problem/4/A) | 800 | [Link](Codeforces/Watermelon.cpp) | brute force, math |
 | [Way Too Long Words](https://codeforces.com/problemset/problem/71/A) | 800 | [Link](Codeforces/Way_Too_Long_Words.cpp) | strings |
 | [Team ](https://codeforces.com/problemset/problem/231/A) | 800 | [Link](Codeforces/Team.cpp) | brute force, greedy |
+| [Bit++ ](https://codeforces.com/problemset/problem/282/A) | 800 | [Link](Codeforces/Bitpp.cpp) | implementation |
+| [Next Round](https://codeforces.com/problemset/problem/158/A) | 800 | [Link](Codeforces/Next_Round.cpp) | *special problem, implementation |
 | [ ]() | 000 | [Link](Codeforces/) |  |
 
 
