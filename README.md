@@ -29,6 +29,7 @@ This repository contains my solutions to algorithmic problems on various platfor
 | [Next Round](https://codeforces.com/problemset/problem/158/A) | 800 | [Link](Codeforces/Next_Round.cpp) | *special problem, implementation |
 | [Football](https://codeforces.com/contest/96/problem/A) | 900 | [Link](Codeforces/Football.cpp) | implementation, strings |
 | [Twins](https://codeforces.com/contest/160/problem/A) | 900 | [Link](Codeforces/Twins.cpp) | greedy, sortings |
+| [Even Odds](https://codeforces.com/contest/318/problem/A) | 900 | [Link](Codeforces/Even_Odds.cpp) | math |
 | [ ]() | 000 | [Link](Codeforces/) |  |
 
 
