@@ -27,6 +27,9 @@ This repository contains my solutions to algorithmic problems on various platfor
 | [Team ](https://codeforces.com/problemset/problem/231/A) | 800 | [Link](Codeforces/Team.cpp) | brute force, greedy |
 | [Bit++ ](https://codeforces.com/problemset/problem/282/A) | 800 | [Link](Codeforces/Bitpp.cpp) | implementation |
 | [Next Round](https://codeforces.com/problemset/problem/158/A) | 800 | [Link](Codeforces/Next_Round.cpp) | *special problem, implementation |
+| [Football](https://codeforces.com/contest/96/problem/A) | 900 | [Link](Codeforces/Football.cpp) | implementation, strings |
+| [Twins](https://codeforces.com/contest/160/problem/A) | 900 | [Link](Codeforces/Twins.cpp) | greedy, sortings |
 | [ ]() | 000 | [Link](Codeforces/) |  |
+
 
 
